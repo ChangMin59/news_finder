@@ -1,0 +1,71 @@
+# =========================
+# Virtual Environment
+# =========================
+python/
+.venv/
+venv/
+env/
+
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# =========================
+# PyCharm / IDE
+# =========================
+.idea/
+.vscode/
+
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+*.env
+config.ini
+secrets.json
+
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+
+# =========================
+# Database / Local Data
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+db/
+
+
+# =========================
+# Exported Files
+# =========================
+exports/
+output/
+downloads/
+
+
+# =========================
+# Build / Packaging
+# =========================
+build/
+dist/
+*.spec
+
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
